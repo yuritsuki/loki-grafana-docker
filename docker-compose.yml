@@ -8,8 +8,6 @@ services:
       - ./loki-config.yml:/etc/loki/config.yml
       - ./data:/loki
     command: -config.file=/etc/loki/config.yml
-    ports:
-      - "3100:3100"
     restart: always
 
   grafana:
